@@ -155,14 +155,17 @@ function App() {
         <li>Chappell Roan</li>
         <li>Nirvana</li>
         <li>Arctic Monkeys</li>
+        <li>Muse</li>
         <li>The Cure</li>
         <li>Laufey</li>
         <li>5 Seconds of Summer</li>
         <li>Måneskin</li>
+        <li>Radiohead</li>
         <li>DPR IAN</li>
         <li>Fuji Kaze</li>
         <li>Sabrina Carpenter</li>
         <li>Taylor Swift</li>
+        <li>Franz Ferdinand</li>
       </ul>
     </div>
     <div className="container-movies">
